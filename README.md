@@ -51,7 +51,7 @@ MLflow · DVC · ZenML · GitHub Actions · Docker
 
 | Project | Description |
 |---|---|
-| [Malaria Cell Classification](https://github.com/salehbedda/Disease-Prediction-Model-master) | Deep learning for medical image classification. |
+| [Malaria Cell Classification](https://github.com/salehbedda/malaria-cell-classification) | Deep learning for medical image classification. |
 | [Histopathologic Cancer Detection](https://github.com/salehbedda/histopathologic_cancer_detector) | Computer vision, model comparison, and performance evaluation. |
 
 ## Certifications & Professional Development
